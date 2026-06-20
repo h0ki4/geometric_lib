@@ -8,6 +8,7 @@
 5. Get the answer!
 
 # Math formulas
+
 ## Area
 - Circle: `S = πR²`
 - Rectangle: `S = ab`
